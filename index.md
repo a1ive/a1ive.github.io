@@ -57,6 +57,12 @@ layout: default
 
   Loads EFI applications from Windows Boot Manager.
 
+- ### [prime-ime](https://github.com/a1ive/prime-ime)
+
+  ![license](https://img.shields.io/badge/license-MPL--2.0-blue) ![stars](https://img.shields.io/github/stars/a1ive/prime-ime?style=flat) ![total](https://img.shields.io/github/downloads/a1ive/prime-ime/total)
+
+  A small, portable input method engine for Chinese, Japanese and Korean, written in C for the UEFI pre-boot environment.
+
 - ### [ZenEmu](https://github.com/a1ive/ZenEmu)
 
   ![license](https://img.shields.io/github/license/a1ive/ZenEmu) ![stars](https://img.shields.io/github/stars/a1ive/ZenEmu?style=flat) ![total](https://img.shields.io/github/downloads/a1ive/ZenEmu/total)
